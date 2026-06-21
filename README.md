@@ -4,6 +4,12 @@ A learning project: build a simple but real **coding agent** (think a tiny Claud
 
 > **The one-sentence mental model:** *An agent is just an LLM, a loop, and some tools.* Everything else is refinement. ([source](https://ampcode.com/notes/how-to-build-an-agent))
 
+## Project description
+
+This repository is an educational, from-scratch Python implementation of a terminal coding agent. It shows the core mechanics behind modern AI coding tools: a model-driven agent loop, tool calling, file exploration, targeted code edits, shell command execution, permission checks, streaming responses, usage reporting, context compaction, and pluggable OpenAI/Gemini providers.
+
+It is meant to be read, modified, and learned from. It is not a production coding agent, but a small reference implementation for understanding how production coding agents are structured under the hood.
+
 ## What we're building
 
 By the end, a command-line agent that can:
@@ -87,11 +93,11 @@ coding-agent-from-scratch/
 
 ```bash
 # 1. Clone and enter the project
-git clone https://github.com/<your-username>/coding-agent-from-scratch.git
+git clone https://github.com/osama96gh/coding-agent-from-scratch.git
 cd coding-agent-from-scratch
 
 # 2. Create a virtual environment and install dependencies
-python -m venv .venv
+python3 -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 
@@ -99,8 +105,8 @@ pip install -r requirements.txt
 cp .env.example .env             # then edit .env and paste your key
 
 # 4. Run the agent
-python agent/main.py             # OpenAI (default)
-LLM_PROVIDER=gemini python agent/main.py   # or Gemini
+python3 agent/main.py             # OpenAI (default)
+LLM_PROVIDER=gemini python3 agent/main.py   # or Gemini
 ```
 
 Then just talk to it in your terminal — ask it to read a file, run your tests, make an edit. Type `exit` (or Ctrl-C) to quit.
